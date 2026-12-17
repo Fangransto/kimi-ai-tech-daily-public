@@ -1,28 +1,28 @@
 # Kimi AI 与科技早报
 
-> 发布日期：2026-12-17  
-> 统计范围：2026-12-16 07:00:00—2026-12-17 07:00:00（UTC+8）  
+> 发布日期：2026-12-18  
+> 统计范围：2026-12-17 07:01:00—2026-12-18 07:01:00（UTC+8）  
 > 筛选标准：过去 24 小时内，优先官方公告与权威媒体原创报道，按重要性、影响力和时效性选取 5 条。
 
-## 1. [Google 发布网络安全模型 Gemini Titanium，采取严格准入](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+## 1. [Meta 发布 Muse Video 2 与 Muse Image 2，视频单次最长 30 秒](https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40)
 
-Gemini Titanium 覆盖漏洞发现、利用验证、渗透测试、修复、恶意软件逆向、安全运营和 AI 红队七类任务，仅向 Fairwind Beacon 审核伙伴开放，Google 称五组研究人员在 48 小时早期测试中借助该模型发现并报告了 100 多个零日漏洞。
+两款生成模型已面向开发者和多个创意平台开放，Muse Video 2 支持对白、音乐、音效及图像、草图和粗动画引导，720p 视频 API 定价为每秒 0.08 美元，并在 Arena 的文生视频、图生视频和视频编辑榜单中居首。
 
-## 2. [Google 以 10 亿美元和解 FTC 儿童隐私指控，搜索将不再强制使用 AI](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law)
+## 2. [Mistral 发布 Nano 与 Flash 5 开放权重模型，主打低成本部署](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
 
-Google 同意支付 10 亿美元，并允许家长和学校使用不带 Gemini AI 模式的搜索，以了结美国联邦贸易委员会关于其在儿童隐私保护方面违法的指控。
+Mistral Nano 可在单张 NVIDIA H100 上运行，4220 亿参数的 Flash 5 面向金融、Agent 工程和网络防御等任务，两款模型均与 NVIDIA 合作从头预训练，并强调长序列与 Agent 工作负载效率。
 
-## 3. [Cloudflare：2026 年机器人已贡献约六成 HTML 请求](https://blog.cloudflare.com/radar-2026-year-in-review)
+## 3. [TikTok 因“成瘾设计”被欧盟罚款 20 亿美元，表示将上诉](https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/)
 
-Cloudflare 年度报告显示其网络全年约 60% 的 HTML 请求来自机器人，自动化请求同比增长 94%，同时 Claude 在第四季度平均占 AI Agent 请求量的 50%。
+欧盟认定 TikTok 未充分评估和缓解无限滚动、自动播放及个性化推荐带来的风险，开出《数字服务法》迄今最高罚单并要求整改关键功能，TikTok 则强烈反对该决定并计划上诉。
 
-## 4. [Meta 将 Muse Agent 引入智能眼镜，在美国启动 Beta](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)
+## 4. [Apple 与美光达成约 85 亿美元美国制造存储芯片合作](https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/)
 
-Meta 开始在美国向兼容智能眼镜推送 Muse Beta，支持通过语音设置提醒、处理行程和跨设备延续任务，但目前仅覆盖部分体验，且与 Meta AI 不能同时启用。
+双方宣布约 85 亿美元的财务承诺与弗吉尼亚州制造投资，扩大美国本土先进存储芯片的生产与供应合作。
 
-## 5. [Meta 被曝数据中心建设落后于内部目标，公司称算力需求已满足](https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/)
+## 5. [Claude 桌面端推出 Quick Write Beta，可在其他应用中语音输入](https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation)
 
-WIRED 根据内部文件报道称，Meta 2026 年新增 2.1GW 算力容量的目标在 10 月一度面临 847MW 缺口、近期预期缺口缩小至约 300MW，Meta 则回应称已实现目标的大部分并满足内部算力需求。
+Quick Write 支持 Windows、macOS 和 Linux 用户按住快捷键在几乎所有应用或网站中转写语音、润色或生成文本，音频不会被存储，相关文本请求默认不用于模型训练。
 
 ---
 
