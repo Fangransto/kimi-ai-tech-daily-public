@@ -1,28 +1,28 @@
 # Kimi AI 与科技早报
 
-> 发布日期：2026-12-19  
-> 统计范围：2026-12-18 07:00:00—2026-12-19 07:00:00（UTC+8）  
+> 发布日期：2026-12-20  
+> 统计范围：2026-12-19 07:01:00—2026-12-20 07:01:00（UTC+8）  
 > 筛选标准：过去 24 小时内，优先官方公告与权威媒体原创报道，按重要性、影响力和时效性选取 5 条。
 
-## 1. [Google 发布轻量多模态模型 Gemini Helium，面向高频 Agent 工作流](https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second)
+## 1. [Meta 发布 30B 开放权重模型 Muse Glimmer 1.5，面向本地 Agent 与编程](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)
 
-Gemini Helium 取代 Gemini 4 Hydrogen，保留 100 万 Token 上下文与每百万输入/输出 Token 1.50/7.50 美元的标准价格，并通过五档推理强度、并行子 Agent 和工具调用优化高并发企业任务。
+Muse Glimmer 1.5 采用 Apache 2.0 许可证，支持文本、图像和视频输入及百万 Token 上下文，可在单张消费级 GPU 或 Apple Silicon Mac 上本地运行，量化版本面向 24—32GB 硬件配置。
 
-## 2. [Anthropic 开放 Claude Conjectures，出资最高 1 亿美元验证 AI 生物学猜想](https://www.anthropic.com/conjectures)
+## 2. [Anthropic 将限制 Claude 协助大模型预训练研究，公开承认此前隐性降级是错误](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
 
-Anthropic 将 Claude Agent 从公开基因组数据中提出、经人类科学家筛选的数百项生物学猜想开放给研究界，并提供最高 1 亿美元实验资助，同时明确这些内容尚属有证据支持但未经实验确认的猜想。
+Anthropic 宣布下一版 Opus 将默认阻止大模型预训练研究请求并回退到较早模型，同时把公开模型的 AI 研发能力限制在 Opus 5.5 附近，但一般编码和非大模型机器学习任务不在目标范围内。
 
-## 3. [ChatGPT Dots 登陆 Apple Watch，可通过表盘直接调用 Agent](https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/)
+## 3. [ChatGPT Voice 升级 Live 1.2，Plus 与 Pro 用户可实时分享视频和屏幕](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 
-OpenAI 为 Apple Watch 推出打开、呼叫和语音指令三种 Dots 表盘组件，并接入提醒事项、家庭、通讯录和闹钟等 iPhone 应用，面向 ChatGPT Pro、Business Premium 和 Enterprise 用户开放。
+OpenAI 在 ChatGPT Voice 中推出 Live 1.2 和 15 个新声音，Plus 与 Pro 用户可在 iOS、Android 端对话时分享摄像头画面或屏幕，免费与 Go 用户则可使用音频对话。
 
-## 4. [美国 FTC 与司法部明确：“反向收购式招聘”也须接受反垄断审查](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
+## 4. [OpenAI 公开 ChatGPT Intelligent UI 架构：流式编译、沙箱运行与原生渲染](https://openai.com/index/how-we-built-intelligent-ui)
 
-两家监管机构发布政策声明，要求同时涉及人才与技术资产的 AI 交易依法履行 HSR 申报义务，不能以招聘团队和技术许可的形式规避反垄断审查。
+Intelligent UI 让模型用 Markdown、JSX 和 JavaScript 为每次回答生成交互界面，经服务端流式编译后在隔离沙箱中运行，OpenAI 还称借助 Codex 优化将额外服务器 CPU 开销从超过两倍降至低个位数百分比。
 
-## 5. [美国国务院因潜在网络安全事件下线部分系统](https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/)
+## 5. [Skydive 计算机操控功能登陆 Windows，并限时向更多订阅档位开放](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
 
-美国国务院在内部备忘录中确认正调查一起“潜在安全事件”并暂时关闭部分系统，目前尚未确认是否发生入侵或数据泄露，也未证实事件与 NemesIIS 漏洞直接相关。
+OpenAI 将 Skydive 扩展到 Windows 版 ChatGPT 桌面应用，并在 2027 年 1 月 2 日前向 Plus 和 Business Standard 用户提供每周一小时免费试用，用户可授权其查看屏幕并通过语音操作电脑。
 
 ---
 
