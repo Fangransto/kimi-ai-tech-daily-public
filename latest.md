@@ -1,28 +1,28 @@
 # Kimi AI 与科技早报
 
-> 发布日期：2026-12-20  
-> 统计范围：2026-12-19 07:01:00—2026-12-20 07:01:00（UTC+8）  
+> 发布日期：2026-12-21  
+> 统计范围：2026-12-20 07:01:00—2026-12-21 07:01:00（UTC+8）  
 > 筛选标准：过去 24 小时内，优先官方公告与权威媒体原创报道，按重要性、影响力和时效性选取 5 条。
 
-## 1. [Meta 发布 30B 开放权重模型 Muse Glimmer 1.5，面向本地 Agent 与编程](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)
+## 1. [OpenAI 发布 BSD 猜想秩部分的 AI 辅助证明，Lean 版本获独立核验](https://www.yahoo.com/news/science/articles/openai-solves-million-dollar-math-143000078.html)
 
-Muse Glimmer 1.5 采用 Apache 2.0 许可证，支持文本、图像和视频输入及百万 Token 上下文，可在单张消费级 GPU 或 Apple Silicon Mac 上本地运行，量化版本面向 24—32GB 硬件配置。
+OpenAI 公布近 900 页论文及 Lean 形式化证明，声称解决 Birch and Swinnerton-Dyer 猜想的千禧年奖项表述，MIT 数学家 Andrew Sutherland 已独立确认 Lean 证明的逻辑正确性，但完整数学审查与 Clay 数学研究所的正式认可仍需时间。
 
-## 2. [Anthropic 将限制 Claude 协助大模型预训练研究，公开承认此前隐性降级是错误](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+## 2. [美国将三家日本 AI 企业列入实体清单，指控其参与芯片转移](https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling)
 
-Anthropic 宣布下一版 Opus 将默认阻止大模型预训练研究请求并回退到较早模型，同时把公开模型的 AI 研发能力限制在 Opus 5.5 附近，但一般编码和非大模型机器学习任务不在目标范围内。
+美国商务部把 Ubitus、Visual Technology 和 NHP Solution 纳入本轮 47 个实体的新增名单，指控其涉及 AI 芯片转移，但未披露具体交易或最终流向，三家公司获取受管制美国技术将因此受到更严格限制。
 
-## 3. [ChatGPT Voice 升级 Live 1.2，Plus 与 Pro 用户可实时分享视频和屏幕](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+## 3. [开放媒体联盟发布首个面向实际应用的 AV2 开源编码器测试版](https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1)
 
-OpenAI 在 ChatGPT Voice 中推出 Live 1.2 和 15 个新声音，Plus 与 Pro 用户可在 iOS、Android 端对话时分享摄像头画面或屏幕，免费与 Go 用户则可使用音频对话。
+由 Intel 等贡献者开发的 SVT-AV2 0.1-rc2 已开放公开测试，面向流媒体与实时通信等场景，标志着 AV2 从标准文本迈向可实现工具，但项目距离生产就绪仍有距离。
 
-## 4. [OpenAI 公开 ChatGPT Intelligent UI 架构：流式编译、沙箱运行与原生渲染](https://openai.com/index/how-we-built-intelligent-ui)
+## 4. [AMD 在 192GB 统一内存平台上本地运行 7630 亿参数 DeepSeek 模型](https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html)
 
-Intelligent UI 让模型用 Markdown、JSX 和 JavaScript 为每次回答生成交互界面，经服务端流式编译后在隔离沙箱中运行，OpenAI 还称借助 Codex 优化将额外服务器 CPU 开销从超过两倍降至低个位数百分比。
+AMD 展示在单颗 Ryzen AI Max+ PRO 495 上运行 2bit 量化版 DeepSeek V4.1 Flash，将约 165GB 权重放入统一内存、约 135GB 查找表卸载至 SSD，并在启用草稿模型的厂商测试中达到最高每秒 32 Token。
 
-## 5. [Skydive 计算机操控功能登陆 Windows，并限时向更多订阅档位开放](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
+## 5. [EFF 推出开源扩展 Just the Links，可隐藏 Google 与 Bing 的 AI 摘要](https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews)
 
-OpenAI 将 Skydive 扩展到 Windows 版 ChatGPT 桌面应用，并在 2027 年 1 月 2 日前向 Plus 和 Business Standard 用户提供每周一小时免费试用，用户可授权其查看屏幕并通过语音操作电脑。
+这款由人工编写的扩展通过改写搜索网址屏蔽 AI Overviews，同时保留图片、地图等常规搜索功能，支持 Firefox、Safari、Edge、Chrome 及部分 Chromium 衍生浏览器。
 
 ---
 
