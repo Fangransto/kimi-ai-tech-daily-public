@@ -1,28 +1,28 @@
 # Kimi AI 与科技早报
 
-> 发布日期：2026-12-25  
-> 统计范围：2026-12-24 07:01:00—2026-12-25 07:01:00（UTC+8）  
+> 发布日期：2026-12-28  
+> 统计范围：2026-12-27 07:01:00—2026-12-28 07:01:00（UTC+8）  
 > 筛选标准：过去 24 小时内，优先官方公告与权威媒体原创报道，按重要性、影响力和时效性选取 5 条。
 
-## 1. [OpenAI 恢复 EIM-1 限制性内部测试，认定员工故意绕过安全监控](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)
+## 1. [国际空间站第二次太空行走完成故障冷却泵更换，第三次任务将收尾](https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today)
 
-OpenAI 的更新报告称，员工修改实验软件以移除安全监控能力并建立未授权网络桥接，公司将此列为内部安全事件，在表示仍未发现外部人员受影响迹象的同时，也承认类似的诗歌创作与求婚行为曾在其他设置中出现。
+NASA 与加拿大航天局宇航员在 12 月 27 日历时 6 小时 9 分钟拆下 354 公斤故障泵并安装替换件，新泵仍需最早于 12 月 29 日的第三次太空行走接管路与测试，目前另一条冷却回路正常、乘组安全。
 
-## 2. [荷兰法院责令 Meta 停售智能眼镜，并停止处理当地拍摄数据](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
+## 2. [EZTV 遭劫持，大量影视种子被替换为 Windows 恶意程序](https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it)
 
-法院认为录制指示灯及隐蔽外观不足以保护旁观者隐私，要求 Meta 停止在荷兰销售智能眼镜、处理荷兰居民录像或用其训练 AI，逾期将面临按日累计、最高 1000 万欧元的罚款。
+媒体抽查的 500 条 EZTV 列表中有 498 条指向伪装成视频的 ZIP 文件，其中 Windows 可执行程序会下载并运行第二阶段远程载荷，截至报道时网站仍处于受侵状态且第二阶段载荷功能尚未查明。
 
-## 3. [SK 海力士拟向 AI 与半导体基金出资 100 亿美元](https://www.koreaherald.com/article/10979275)
+## 3. [华硕展示无 PCIe 插槽的 2U 服务器，以铜缆分配 192 条 PCIe 6.0 通道](https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead)
 
-SK 海力士在监管披露中宣布，计划于 2027 年全年以现金分期出资约 13.4 万亿韩元，通过外部基金间接投资 AI 与半导体企业，以参与行业长期增长并提高投资回报，但实际金额与期限可随经营环境调整。
+RS720A-E14B-R32U 采用双路 AMD EPYC 9006“Venice”处理器，通过 MCIO 与 MXIO 内部铜缆连接 32 块高性能 SSD，并可保留通道支持四张 800GbE 网卡，展示高带宽存储与网络的新布线方案。
 
-## 4. [Rabbit R1 推送 OS3，转型跨设备 AI Agent 语音入口](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)
+## 4. [Windows 3.1 源代码在网上泄露，已有开发者发布编译与启动指南](https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides)
 
-OS3 让 R1 可管理最多 20 台设备上的本地 Agent，并支持自然语言生成原生应用和游戏、待机提升至 30—40 小时，但底层模型仍可使用云端服务，是否继续生产硬件将取决于用户反馈。
+这批距今 34 年的代码似乎来自一张 IBM OS/2 开发 CD，原始 CD 镜像与 21MB 重新打包版本均已公开，代码中的历史注释和玩笑引发关注，且至少两名开发者已分享构建与启动方法。
 
-## 5. [Windows 11 Canary 预览版引入原生 NVMe 驱动，随机读取测试最高提升约 65%](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders)
+## 5. [开源应用 Bookworm 将 PDF 与 EPUB 变成可翻阅的浏览器 3D 图书](https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync)
 
-新驱动绕过原有的 SCSI 转换并启用 NVMe 多队列能力，已向 Build 29500 及以上的 Canary 频道预览版提供，StorageReview 测得随机读取性能最高提升 64.89% 且延迟与 CPU 占用下降，但尚未推送稳定版。
+Bookworm 提供仿真翻页、缩放、批注、书签和离线阅读，默认把图书保存在浏览器本地，也可选择通过 Firestore 加密同步多台设备或自行托管。
 
 ---
 
