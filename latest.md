@@ -1,28 +1,28 @@
 # Kimi AI 与科技早报
 
-> 发布日期：2026-12-28  
-> 统计范围：2026-12-27 07:01:00—2026-12-28 07:01:00（UTC+8）  
+> 发布日期：2026-12-29  
+> 统计范围：2026-12-28 07:00:00—2026-12-29 07:00:00（UTC+8）  
 > 筛选标准：过去 24 小时内，优先官方公告与权威媒体原创报道，按重要性、影响力和时效性选取 5 条。
 
-## 1. [国际空间站第二次太空行走完成故障冷却泵更换，第三次任务将收尾](https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today)
+## 1. [特朗普拒签 AI 芯片出口管制法案，但将允许其自动成为法律](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
 
-NASA 与加拿大航天局宇航员在 12 月 27 日历时 6 小时 9 分钟拆下 354 公斤故障泵并安装替换件，新泵仍需最早于 12 月 29 日的第三次太空行走接管路与测试，目前另一条冷却回路正常、乘组安全。
+特朗普称不会签署也不会否决《2026 年出口管制现代化法案》，该法案限制向中国出售先进 Blackwell 芯片、要求芯片位置验证并加强国会监督，若国会仍处于会期，法案可在送交总统十天后无需签名自动生效。
 
-## 2. [EZTV 遭劫持，大量影视种子被替换为 Windows 恶意程序](https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it)
+## 2. [中国人工智能法草案首次提请审议，共六章八十一条](https://www.chinadailyhk.com/hk/article/644888)
 
-媒体抽查的 500 条 EZTV 列表中有 498 条指向伪装成视频的 ZIP 文件，其中 Windows 可执行程序会下载并运行第二阶段远程载荷，截至报道时网站仍处于受侵状态且第二阶段载荷功能尚未查明。
+草案提出国家 AI 协调机制、分级分类治理、关键 AI 特别规定和全生命周期安全风险防范，并涵盖国际合作与法律责任，但目前仅完成首次审议，尚未成为法律且完整条文尚未公开。
 
-## 3. [华硕展示无 PCIe 插槽的 2U 服务器，以铜缆分配 192 条 PCIe 6.0 通道](https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead)
+## 3. [Anthropic 停用 Claude Desktop 未公开的设备检测测试，隐私争议发酵](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse)
 
-RS720A-E14B-R32U 采用双路 AMD EPYC 9006“Venice”处理器，通过 MCIO 与 MXIO 内部铜缆连接 32 块高性能 SSD，并可保留通道支持四张 800GbE 网卡，展示高带宽存储与网络的新布线方案。
+第三方离线测试称 Umber Finch 会执行 153 项系统查询并生成 136 字段报告，涉及硬件标识、网络信息和键鼠操作计数，Anthropic 员工称其用于识别账号农场与转售且不读取聊天，但完整遥测范围仍未明确。
 
-## 4. [Windows 3.1 源代码在网上泄露，已有开发者发布编译与启动指南](https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides)
+## 4. [美国国防部将长鑫存储移出中国军事企业清单](https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies)
 
-这批距今 34 年的代码似乎来自一张 IBM OS/2 开发 CD，原始 CD 镜像与 21MB 重新打包版本均已公开，代码中的历史注释和玩笑引发关注，且至少两名开发者已分享构建与启动方法。
+该清单原本将自 2027 年 6 月起限制五角大楼承包商采购含清单企业组件的产品，长鑫存储移出后将不再因该清单受到上述限制，该公司此前曾起诉五角大楼并主张自身并非军事企业。
 
-## 5. [开源应用 Bookworm 将 PDF 与 EPUB 变成可翻阅的浏览器 3D 图书](https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync)
+## 5. [三星将在 CES 2027 展示首款 1100Hz QD-OLED 面板](https://www.tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays)
 
-Bookworm 提供仿真翻页、缩放、批注、书签和离线阅读，默认把图书保存在浏览器本地，也可选择通过 Firestore 加密同步多台设备或自行托管。
+这款 27 英寸面板支持高分辨率 600Hz 与高刷新率 1100Hz 双模式，超过现有 OLED 面板 720Hz 的峰值并支持 VESA DisplayHDR True Black 600，但高刷新率模式的分辨率与上市时间尚未公布。
 
 ---
 
